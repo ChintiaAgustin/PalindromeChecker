@@ -1,0 +1,14 @@
+C:\Users\USER\paradaya\PalindromeChecker\bin\Debug\net10.0\PalindromeChecker.exe
+C:\Users\USER\paradaya\PalindromeChecker\bin\Debug\net10.0\PalindromeChecker.deps.json
+C:\Users\USER\paradaya\PalindromeChecker\bin\Debug\net10.0\PalindromeChecker.runtimeconfig.json
+C:\Users\USER\paradaya\PalindromeChecker\bin\Debug\net10.0\PalindromeChecker.dll
+C:\Users\USER\paradaya\PalindromeChecker\bin\Debug\net10.0\PalindromeChecker.pdb
+C:\Users\USER\paradaya\PalindromeChecker\obj\Debug\net10.0\PalindromeChecker.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\USER\paradaya\PalindromeChecker\obj\Debug\net10.0\PalindromeChecker.AssemblyInfoInputs.cache
+C:\Users\USER\paradaya\PalindromeChecker\obj\Debug\net10.0\PalindromeChecker.AssemblyInfo.cs
+C:\Users\USER\paradaya\PalindromeChecker\obj\Debug\net10.0\PalindromeChecker.csproj.CoreCompileInputs.cache
+C:\Users\USER\paradaya\PalindromeChecker\obj\Debug\net10.0\PalindromeChecker.dll
+C:\Users\USER\paradaya\PalindromeChecker\obj\Debug\net10.0\refint\PalindromeChecker.dll
+C:\Users\USER\paradaya\PalindromeChecker\obj\Debug\net10.0\PalindromeChecker.pdb
+C:\Users\USER\paradaya\PalindromeChecker\obj\Debug\net10.0\PalindromeChecker.genruntimeconfig.cache
+C:\Users\USER\paradaya\PalindromeChecker\obj\Debug\net10.0\ref\PalindromeChecker.dll
